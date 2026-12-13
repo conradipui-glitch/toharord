@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'">
+  <meta name="theme-color" content="#122926">
+  <title>Tohar RD · Как открыть панель</title>
+  <style>
+    *{box-sizing:border-box}
+    :root{color-scheme:light;--ink:#122926;--paper:#f2f1e9;--orange:#f25a28;--weak:#485a55;--border:#c9cfc5;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+    body{margin:0;color:var(--ink);background:var(--paper)}
+    header,main,footer{width:min(1150px,89%);margin:auto}
+    header,footer,.mark,.right,.notice{display:flex;align-items:center}
+    header,footer{justify-content:space-between;gap:20px}
+    header{padding:27px 0;border-bottom:1px solid var(--border)}
+    .mark{font-size:23px;font-weight:720;letter-spacing:-.7px;gap:10px}
+    .right,.tag,.mono,.plate,.numeral{font-family:"Cascadia Mono",Consolas,monospace}
+    .right,.tag,.plate{font-size:12px;line-height:1.3;text-transform:uppercase;letter-spacing:1.3px;font-weight:600}
+    .right{gap:9px;color:var(--weak)}
+    main{padding-block:clamp(35px,6.6vh,84px)}
+    .lead{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5.6vw,80px);align-items:center}
+    .tag{display:flex;gap:10px;align-items:center;color:#94411f}
+    .tag:before{content:"";width:24px;height:2px;background:var(--orange)}
+    h1{font-size:clamp(46px,6vw,82px);letter-spacing:-.068em;line-height:1.01;margin:21px 0 23px;font-weight:650}
+    .intro{color:var(--weak);font-size:clamp(17px,1.52vw,20px);line-height:1.5;margin:0 0 29px;max-width:45ch}
+    .button{display:inline-flex;align-items:center;gap:26px;justify-content:center;text-decoration:none;color:white;background:var(--ink);font-weight:600;font-size:17px;padding:15px 20px;border-radius:8px}
+    .button:hover{background:#234e44}
+    a:focus-visible,summary:focus-visible{outline:3px solid #d65322;outline-offset:6px}
+    .plate{isolation:isolate;position:relative;overflow:hidden;border-radius:17px;aspect-ratio:1.28;background:#122926;color:#c6d7ce}
+    .plate>svg{position:absolute;inset:0;width:100%;height:100%}
+    .top,.bottom{position:absolute;left:6.5%;display:flex;align-items:center;gap:10px;letter-spacing:1.3px;font-size:11px}
+    .top{top:7.5%}.bottom{bottom:7.5%;color:#e5efb6}
+    .top:before{content:"";width:7px;height:7px;background:#ff7849;border-radius:2px}
+    .instructions{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:30px;margin:clamp(43px,8vh,92px) 0 0;padding:27px 0 28px;border-top:1px solid var(--border);scroll-margin-top:25px;list-style:none}
+    .instructions li{position:relative;padding-left:44px}
+    .numeral{font-size:15px;position:absolute;left:0;top:3px;color:#a74219}
+    h2{margin:0 0 7px;font-size:19px;line-height:1.3;letter-spacing:-.4px}
+    p{margin:0;color:var(--weak)}
+    code{font:500 15px/1.5 Consolas,monospace;color:var(--ink);overflow-wrap:anywhere;white-space:normal}
+    .notice{gap:13px;border-radius:8px;background:#e4e9dc;padding:15px 18px;font-size:15px}
+    .notice svg{flex:none}
+    details{margin-top:24px;border-bottom:1px solid var(--border)}
+    summary{cursor:pointer;list-style:none;padding:17px 0;display:flex;justify-content:space-between;align-items:center;font-size:18px;font-weight:620;gap:14px}
+    summary::-webkit-details-marker{display:none}
+    summary:after{content:"+";font:24px/1 monospace}
+    details[open] summary:after{content:"−"}
+    details p{padding:0 0 23px;max-width:69ch}
+    footer{padding-bottom:26px;font-size:14px;color:var(--weak)}
+    @media(max-width:800px){
+      header,main,footer{width:min(90%,560px)}
+      header{padding:18px 0}.right{font-size:10px;letter-spacing:.9px}.mark{font-size:20px}
+      .lead,.instructions{grid-template-columns:1fr}
+      .lead{gap:30px}h1{font-size:clamp(48px,12.2vw,72px);margin:14px 0 17px}
+      .intro{font-size:17px;margin-bottom:21px}.button{padding:13px 18px;font-size:16px}
+      .plate{aspect-ratio:1.55}.top,.bottom{font-size:10px}
+      .instructions{margin-top:32px;gap:23px;padding:23px 0}
+      .instructions li{padding-left:37px}.notice{align-items:flex-start;font-size:14px}
+      footer{flex-wrap:wrap;font-size:13px;gap:4px}
+    }
+    @media(max-width:360px){.right{font-size:9px}.right svg{display:none}.plate{aspect-ratio:1.3}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="mark">
+      <svg width="35" height="35" viewBox="0 0 35 35" aria-hidden="true">
+        <rect width="35" height="35" rx="8" fill="#122926"/><path d="M7 10H25V14H18V26H14V14H7Z" fill="#f2f1e9"/><rect x="22" y="19" width="6" height="7" rx="1" fill="#ff7541"/>
+      </svg>Tohar RD
+    </div>
+    <div class="right"><svg width="15" height="17" viewBox="0 0 15 17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="7" width="11" height="8" rx="2"/><path d="M4 7V5a3.5 3.5 0 0 1 7 0v2"/></svg>Частный доступ</div>
+  </header>
+  <main>
+    <section class="lead">
+      <div>
+        <div class="tag">Удалённый рабочий стол</div>
+        <h1>Как открыть<br>панель</h1>
+        <p class="intro">Начните на своём компьютере. Для входа нужен настроенный файл запуска, который откроет панель в отдельном окне.</p>
+        <a class="button" href="#start">Порядок входа <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#e4edbb" stroke-width="1.8" aria-hidden="true"><path d="M11 3v15m-7-7 7 7 7-7"/></svg></a>
+      </div>
+      <div class="plate" aria-hidden="true">
+        <svg viewBox="0 0 500 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M0 25V0H25" stroke="#9cd1b9" opacity=".14" stroke-width=".7"/></pattern>
+            <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#395e52"/><stop offset="1" stop-color="#19322e"/></linearGradient>
+          </defs>
+          <rect x="-110" y="-50" width="720" height="500" fill="url(#grid)"/>
+          <g stroke="#86a996" opacity=".4"><circle cx="244" cy="194" r="151" stroke-dasharray="3 7"/><path d="M72 195h340M245 28v330" stroke-dasharray="1 9"/></g>
+          <g stroke="#bed7bf" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M130 285 256 329 397 250 270 211Z" fill="#0c201e" stroke="none"/>
+            <path d="m140 126 186-49 14 9-185 54Z" fill="#e1edce"/>
+            <path d="M140 126v132l15 11V137Z" fill="#709681" stroke-width="1.3"/>
+            <path d="m155 136 185-50v134l-185 49Z" fill="#193532" stroke-width="2"/>
+            <path d="m166 145 163-44v99l-163 44Z" fill="url(#glass)" stroke="#6b9885"/>
+            <path d="M176 154 236 138M176 162l35-10" stroke-opacity=".5" stroke-width="2"/>
+            <path d="M187 228v-41l40-11v41Zm7-31 16-4m-16 12 26-7" opacity=".54"/>
+            <path d="M238 247v27l-28 9 23 10 69-19-24-10-12 3v-28Z" fill="#87a78e"/>
+            <path d="m210 283 24 6 68-15M249 245v26l17-4" stroke="#14352e"/>
+            <path d="M238 236l16-4" stroke="#ff8156" stroke-width="2.7"/>
+          </g>
+          <g stroke="#ff9b72" stroke-linejoin="round" stroke-linecap="round" stroke-width="2">
+            <path d="M286 185v-19c0-36 45-45 45-10v18" stroke-width="10" stroke="#ffad87"/>
+            <path d="m270 185 72-20 8 6-73 21Z" fill="#ffd7b1"/>
+            <path d="m270 185 7 7v57l-7-6Z" fill="#b74121"/>
+            <path d="m277 192 73-21v57l-73 21Z" fill="#f56d3a"/>
+            <path d="M309 213a7 8 0 1 1 9-2v11l-9 3Z" stroke="none" fill="#14332d"/>
+          </g>
+          <path d="m360 209 39-11h36m-315 17H62m61 0-5-5m5 5-5 5" stroke="#b3d0b4" opacity=".7" stroke-dasharray="4 4"/>
+          <circle cx="438" cy="198" r="4" fill="#f4784c"/>
+        </svg>
+        <span class="top">Tohar RD</span><span class="bottom">Локальный запуск</span>
+      </div>
+    </section>
+    <ol class="instructions" id="start">
+      <li><span class="numeral">01</span><h2>Запустите файл</h2><p>Откройте <code>Open-Tohar-RD.cmd</code> из своей папки Tohar RD на настроенном компьютере.</p></li>
+      <li><span class="numeral">02</span><h2>Подтвердите вход</h2><p>Следуйте подсказкам программы. Если браузер предупреждает о сертификате, остановитесь.</p></li>
+      <li><span class="numeral">03</span><h2>Завершите сеанс</h2><p>Нажмите «Выйти» в панели и закройте отдельное окно браузера. Программа отключит канал.</p></li>
+    </ol>
+    <div class="notice">
+      <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="9"/><path d="M11 10v6m0-10v2"/></svg>
+      Здесь нет формы входа. Никому не передавайте пароль, одноразовые коды или QR-коды.
+    </div>
+    <details>
+      <summary>На компьютере нет файла запуска</summary>
+      <p>Одна ссылка не даёт доступа к рабочему столу. Обратитесь к владельцу системы за настройкой. Не запускайте копии программы из случайных сообщений или с чужих устройств.</p>
+    </details>
+  </main>
+  <footer><span>Tohar RD</span><span>Справка по входу</span></footer>
+</body>
+</html>
